@@ -1,0 +1,6 @@
+# Ignore general things
+.DS_Store
+node_modules/
+.env
+
+# Note: frontend and backend should have their own .gitignore files.
